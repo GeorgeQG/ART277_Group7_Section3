@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="500" height="220">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A0033"/>
+      <stop offset="100%" style="stop-color:#3D006B"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="220" fill="url(#bg2)"/>
+  <!-- Three people silhouettes -->
+  <!-- Person 1 -->
+  <circle cx="120" cy="80" r="30" fill="#6A0DAD"/>
+  <rect x="90" y="115" width="60" height="70" rx="10" fill="#4B0082"/>
+  <!-- Person 2 (center, slightly larger = instructor) -->
+  <circle cx="250" cy="70" r="36" fill="#8B00BB"/>
+  <rect x="215" y="110" width="70" height="80" rx="10" fill="#6A0DAD"/>
+  <!-- Person 3 -->
+  <circle cx="380" cy="80" r="30" fill="#6A0DAD"/>
+  <rect x="350" y="115" width="60" height="70" rx="10" fill="#4B0082"/>
+  <!-- Music note on instructor -->
+  <text x="238" y="82" font-size="28" fill="#FFD700">♪</text>
+  <!-- Gold stars -->
+  <text x="105" y="88" font-size="20" fill="#FFD700">★</text>
+  <text x="365" y="88" font-size="20" fill="#FFD700">★</text>
+  <!-- Bottom text -->
+  <text x="250" y="205" font-family="Georgia, serif" font-size="13" fill="#D8B4FE" text-anchor="middle" letter-spacing="3">OUR DEDICATED TEAM</text>
+</svg>

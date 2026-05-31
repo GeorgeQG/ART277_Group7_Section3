@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Background pill -->
+  <rect x="0" y="0" width="200" height="60" rx="12" fill="#4B0082"/>
+  <!-- Music note -->
+  <ellipse cx="22" cy="42" rx="7" ry="5" fill="#FFD700"/>
+  <rect x="28" y="18" width="3" height="26" fill="#FFD700"/>
+  <ellipse cx="38" cy="36" rx="7" ry="5" fill="#FFD700"/>
+  <rect x="44" y="14" width="3" height="24" fill="#FFD700"/>
+  <rect x="28" y="18" width="19" height="3" fill="#FFD700"/>
+  <!-- Headphone arc -->
+  <path d="M58 38 Q58 22 75 22 Q92 22 92 38" stroke="#FFD700" stroke-width="3" fill="none"/>
+  <rect x="54" y="35" width="7" height="10" rx="3" fill="#FFD700"/>
+  <rect x="88" y="35" width="7" height="10" rx="3" fill="#FFD700"/>
+  <!-- Brand name -->
+  <text x="105" y="28" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FFD700">MelodyPoint</text>
+  <text x="108" y="45" font-family="Georgia, serif" font-size="9" fill="#ffffff" letter-spacing="2">MUSIC SCHOOL</text>
+</svg>
